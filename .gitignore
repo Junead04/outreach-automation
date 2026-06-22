@@ -1,0 +1,9 @@
+.env
+tracking/credentials.json
+tracking/token.json
+tracking/public_url.txt
+database/leads.db
+__pycache__/
+*.pyc
+venv/
+.streamlit/secrets.toml 

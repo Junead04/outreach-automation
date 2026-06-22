@@ -1,0 +1,846 @@
+2026-05-25 11:54:02,385 [INFO] stage1_scraper: DEMO MODE — inserting 10 fake leads for segment: CTO healthcare India
+2026-05-25 11:54:02,793 [INFO] stage1_scraper: Demo: inserted 10 fake leads
+2026-05-26 17:20:20,868 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CTO healthcare India', limit=50
+2026-05-26 17:20:20,868 [INFO] stage1_scraper: Launching Apify actor...
+2026-05-26 17:20:22,426 [ERROR] stage1_scraper: Failed to start Apify actor: 404 {
+  "error": {
+    "type": "page-not-found",
+    "message": "We have bad news: there is no API endpoint at this URL. Did you specify it correctly?"
+  }
+}
+2026-05-26 17:20:22,431 [WARNING] stage1_scraper: No profiles returned. Check your Apify token and actor ID.
+2026-05-26 17:20:23,735 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:20:25,311 [DEBUG] hunter_enricher: Hunter found domain for 'HealthTech India': healthtechindia.com
+2026-05-26 17:20:37,076 [ERROR] hunter_enricher: Hunter request failed: HTTPSConnectionPool(host='api.hunter.io', port=443): Read timed out. (read timeout=10)
+2026-05-26 17:20:38,779 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:20:41,234 [DEBUG] hunter_enricher: Hunter found domain for 'MedPlus Solutions': medpluspr.com
+2026-05-26 17:20:44,667 [INFO] hunter_enricher: Hunter found email for Arjun Mehta: arjun@medpluspr.com (confidence: 85%)
+2026-05-26 17:20:47,707 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:20:56,350 [DEBUG] hunter_enricher: Hunter: no domain found for company 'CareFirst Digital', skipping
+2026-05-26 17:20:58,581 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:21:04,345 [DEBUG] hunter_enricher: Hunter found domain for 'Apollo HealthCare': apollohealthcare.com
+2026-05-26 17:21:14,108 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:21:16,988 [DEBUG] hunter_enricher: Hunter found domain for 'Practo Technologies': pramati.com
+2026-05-26 17:21:19,892 [INFO] hunter_enricher: Hunter found email for Deepa Krishnan: deepak@pramati.com (confidence: 98%)
+2026-05-26 17:21:22,270 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:21:26,809 [DEBUG] hunter_enricher: Hunter found domain for '1mg Health': cvshealth.com
+2026-05-26 17:21:31,115 [INFO] hunter_enricher: Hunter found email for Rahul Gupta: rahul.gupta@cvshealth.com (confidence: 97%)
+2026-05-26 17:21:33,466 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:21:35,111 [DEBUG] hunter_enricher: Hunter found domain for 'Manipal Hospitals': manipalhospitals.com
+2026-05-26 17:21:37,468 [INFO] hunter_enricher: Hunter found email for Meera Pillai: meera.pillai@manipalhospitals.com (confidence: 80%)
+2026-05-26 17:21:39,227 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:21:41,450 [DEBUG] hunter_enricher: Hunter found domain for 'Fortis Healthcare': fortishealthcare.com
+2026-05-26 17:21:48,996 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:21:52,028 [DEBUG] hunter_enricher: Hunter found domain for 'Portea Medical': porteamedical.com
+2026-05-26 17:21:56,559 [WARNING] apollo_enricher: Apollo API error: 422 {"error":"API key must be passed in the X-Api-Key header for security reasons. Refer to the documentation for more details: https://docs.apollo.io/docs/test-api-key","error_code":"INVALID_API_KEY_LOCA
+2026-05-26 17:21:58,907 [DEBUG] hunter_enricher: Hunter found domain for 'Narayana Health': narayanahealth.org
+2026-05-26 17:22:02,748 [INFO] hunter_enricher: Hunter found email for Suresh Kumar: suresh.kumar@narayanahealth.org (confidence: 96%)
+2026-05-26 17:22:03,788 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-05-26 17:22:04,944 [ERROR] message_generator: Message generation failed for Arjun Mehta: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-05-26 17:22:04,948 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-05-26 17:22:04,949 [ERROR] message_generator: Message generation failed for Deepa Krishnan: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-05-26 17:22:04,953 [INFO] message_generator: Generating email message for: Rahul Gupta (provider: groq)
+2026-05-26 17:22:04,954 [ERROR] message_generator: Message generation failed for Rahul Gupta: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-05-26 17:22:04,959 [INFO] message_generator: Generating email message for: Meera Pillai (provider: groq)
+2026-05-26 17:22:04,959 [ERROR] message_generator: Message generation failed for Meera Pillai: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-05-26 17:22:04,963 [INFO] message_generator: Generating email message for: Suresh Kumar (provider: groq)
+2026-05-26 17:22:04,963 [ERROR] message_generator: Message generation failed for Suresh Kumar: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-05-26 17:27:02,541 [INFO] stage1_scraper: DEMO MODE — inserting 10 fake leads for segment: CTO healthcare India
+2026-05-26 17:27:02,546 [INFO] stage1_scraper: Demo: inserted 0 fake leads
+2026-05-26 17:29:10,304 [INFO] stage1_scraper: DEMO MODE — inserting 10 fake leads for segment: CTO healthcare India
+2026-05-26 17:29:10,340 [INFO] stage1_scraper: Demo: inserted 10 fake leads
+2026-05-26 17:29:51,233 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/people/match is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:29:52,992 [DEBUG] hunter_enricher: Hunter found domain for 'HealthTech India': healthtechindia.com
+2026-05-26 17:30:00,352 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/people/match is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:30:02,272 [DEBUG] hunter_enricher: Hunter found domain for 'MedPlus Solutions': medpluspr.com
+2026-05-26 17:30:03,871 [INFO] hunter_enricher: Hunter found email for Arjun Mehta: arjun@medpluspr.com (confidence: 85%)
+2026-05-26 17:30:05,710 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/people/match is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:30:10,951 [DEBUG] hunter_enricher: Hunter: no domain found for company 'CareFirst Digital', skipping
+2026-05-26 17:30:12,831 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/people/match is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:30:16,192 [DEBUG] hunter_enricher: Hunter found domain for 'Apollo HealthCare': apollohealthcare.com
+2026-05-26 17:30:21,152 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/people/match is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:30:22,592 [DEBUG] hunter_enricher: Hunter found domain for 'Practo Technologies': pramati.com
+2026-05-26 17:30:23,464 [INFO] hunter_enricher: Hunter found email for Deepa Krishnan: deepak@pramati.com (confidence: 98%)
+2026-05-26 17:30:25,312 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/people/match is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:30:26,751 [DEBUG] hunter_enricher: Hunter found domain for '1mg Health': cvshealth.com
+2026-05-26 17:30:28,034 [INFO] hunter_enricher: Hunter found email for Rahul Gupta: rahul.gupta@cvshealth.com (confidence: 97%)
+2026-05-26 17:30:29,866 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/people/match is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:30:31,244 [DEBUG] hunter_enricher: Hunter found domain for 'Manipal Hospitals': manipalhospitals.com
+2026-05-26 17:40:53,730 [INFO] stage1_scraper: DEMO MODE — inserting 10 fake leads for segment: CTO healthcare India
+2026-05-26 17:40:53,768 [INFO] stage1_scraper: Demo: inserted 10 fake leads
+2026-05-26 17:41:22,277 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/mixed_people/search is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:41:23,557 [DEBUG] hunter_enricher: Hunter found domain for 'HealthTech India': healthtechindia.com
+2026-05-26 17:41:24,778 [DEBUG] hunter_enricher: Hunter: no email found for Priya Sharma
+2026-05-26 17:41:26,546 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/mixed_people/search is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:41:27,581 [DEBUG] hunter_enricher: Hunter found domain for 'MedPlus Solutions': medpluspr.com
+2026-05-26 17:41:28,851 [INFO] hunter_enricher: Hunter found email for Arjun Mehta: arjun@medpluspr.com (confidence: 85%)
+2026-05-26 17:41:30,708 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/mixed_people/search is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:41:34,600 [DEBUG] hunter_enricher: Hunter: no domain found for company 'CareFirst Digital', skipping
+2026-05-26 17:41:36,446 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/mixed_people/search is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 17:41:38,125 [DEBUG] hunter_enricher: Hunter found domain for 'Apollo HealthCare': apollohealthcare.com
+2026-05-26 17:41:39,077 [DEBUG] hunter_enricher: Hunter: no email found for Vikram Nair
+2026-05-26 17:41:40,996 [WARNING] apollo_enricher: Apollo API error: 403 {"error":"api/v1/mixed_people/search is not accessible with this api_key on a free plan. Please upgrade your plan from https://app.apollo.io/.","error_code":"API_INACCESSIBLE"}
+2026-05-26 18:00:18,710 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CTO healthcare India', limit=3
+2026-05-26 18:00:18,710 [INFO] stage1_scraper: Launching Apify actor...
+2026-05-26 18:00:20,420 [ERROR] stage1_scraper: Failed to start Apify actor: 404 {
+  "error": {
+    "type": "page-not-found",
+    "message": "We have bad news: there is no API endpoint at this URL. Did you specify it correctly?"
+  }
+}
+2026-05-26 18:00:20,423 [WARNING] stage1_scraper: No profiles returned. Check your Apify token and actor ID.
+2026-05-26 22:41:02,762 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CTO healthcare India', limit=3
+2026-05-26 22:41:02,762 [INFO] stage1_scraper: Launching Apify actor...
+2026-05-26 22:41:04,772 [ERROR] stage1_scraper: Failed to start Apify actor: 403 {
+  "error": {
+    "type": "full-permission-actor-not-approved",
+    "message": "This Actor requires full access to your account. You must approve its permissions before running it.",
+    "data": {
+      "approvalUrl": "https://console.apify.com/actors/2SyF0bVxmgGr8IVCZ?approvePermissions=true"
+    }
+  }
+}
+2026-05-26 22:41:04,774 [WARNING] stage1_scraper: No profiles returned. Check your Apify token and actor ID.
+2026-05-26 22:42:08,739 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CTO healthcare India', limit=3
+2026-05-26 22:42:08,740 [INFO] stage1_scraper: Launching Apify actor...
+2026-05-26 22:42:10,370 [ERROR] stage1_scraper: Failed to start Apify actor: 403 {
+  "error": {
+    "type": "full-permission-actor-not-approved",
+    "message": "This Actor requires full access to your account. You must approve its permissions before running it.",
+    "data": {
+      "approvalUrl": "https://console.apify.com/actors/2SyF0bVxmgGr8IVCZ?approvePermissions=true"
+    }
+  }
+}
+2026-05-26 22:42:10,372 [WARNING] stage1_scraper: No profiles returned. Check your Apify token and actor ID.
+2026-05-27 13:21:28,323 [INFO] stage1_scraper: DEMO MODE — inserting 3 fake leads for segment: CTO healthcare India
+2026-05-27 13:21:28,338 [INFO] stage1_scraper: Demo: inserted 3 fake leads
+2026-05-27 13:21:28,344 [DEBUG] apollo_enricher: Apollo skipped for Priya Sharma — using Hunter as primary
+2026-05-27 13:21:30,060 [DEBUG] hunter_enricher: Hunter found domain for 'HealthTech India': healthtechindia.com
+2026-05-27 13:21:32,143 [DEBUG] hunter_enricher: Hunter: no email found for Priya Sharma
+2026-05-27 13:21:34,145 [DEBUG] apollo_enricher: Apollo skipped for Arjun Mehta — using Hunter as primary
+2026-05-27 13:21:36,515 [DEBUG] hunter_enricher: Hunter found domain for 'MedPlus Solutions': medpluspr.com
+2026-05-27 13:21:38,798 [INFO] hunter_enricher: Hunter found email for Arjun Mehta: arjun@medpluspr.com (confidence: 85%)
+2026-05-27 13:21:40,816 [DEBUG] apollo_enricher: Apollo skipped for Sunita Rao — using Hunter as primary
+2026-05-27 13:21:43,880 [DEBUG] hunter_enricher: Hunter: no domain found for company 'CareFirst Digital', skipping
+2026-05-27 13:21:45,892 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-05-27 13:21:48,763 [ERROR] message_generator: Message generation failed for Arjun Mehta: Client.__init__() got an unexpected keyword argument 'proxies'
+2026-05-27 15:27:23,838 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CTO healthcare India', limit=3
+2026-05-27 15:27:23,839 [INFO] stage1_scraper: Launching Apify actor...
+2026-05-27 15:27:25,774 [ERROR] stage1_scraper: Failed to start Apify actor: 400 {
+  "error": {
+    "type": "invalid-input",
+    "message": "Input is not valid: Field input.profileUrls is required"
+  }
+}
+2026-05-27 15:27:25,775 [WARNING] stage1_scraper: No profiles returned. Check your Apify token and actor ID.
+2026-05-27 15:27:25,787 [DEBUG] apollo_enricher: Apollo skipped for Priya Sharma — using Hunter as primary
+2026-05-27 15:27:30,798 [DEBUG] hunter_enricher: Hunter found domain for 'HealthTech India': healthtechindia.com
+2026-05-27 15:27:33,455 [DEBUG] hunter_enricher: Hunter: no email found for Priya Sharma
+2026-05-27 15:27:35,458 [DEBUG] apollo_enricher: Apollo skipped for Sunita Rao — using Hunter as primary
+2026-05-27 15:27:38,476 [DEBUG] hunter_enricher: Hunter: no domain found for company 'CareFirst Digital', skipping
+2026-05-27 15:27:40,489 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-05-27 15:27:45,918 [INFO] message_generator: Groq used 324 tokens (model: llama-3.1-8b-instant)
+2026-05-27 15:27:45,918 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-05-27 15:34:56,703 [INFO] stage1_scraper: DEMO MODE — inserting 3 fake leads for segment: CTO healthcare India
+2026-05-27 15:34:56,705 [INFO] stage1_scraper: Demo: inserted 0 fake leads
+2026-05-27 15:34:56,711 [DEBUG] apollo_enricher: Apollo skipped for Priya Sharma — using Hunter as primary
+2026-05-27 15:34:59,829 [DEBUG] hunter_enricher: Hunter found domain for 'HealthTech India': healthtechindia.com
+2026-05-27 15:35:03,620 [DEBUG] hunter_enricher: Hunter: no email found for Priya Sharma
+2026-05-27 15:35:05,624 [DEBUG] apollo_enricher: Apollo skipped for Sunita Rao — using Hunter as primary
+2026-05-27 15:35:10,787 [DEBUG] hunter_enricher: Hunter: no domain found for company 'CareFirst Digital', skipping
+2026-05-27 15:35:12,795 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-05-27 15:35:19,656 [INFO] message_generator: Groq used 316 tokens (model: llama-3.1-8b-instant)
+2026-05-27 15:35:19,657 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-05-27 22:59:48,373 [INFO] stage1_scraper: DEMO MODE — inserting 3 fake leads for segment: CTO healthcare India
+2026-05-27 22:59:48,386 [INFO] stage1_scraper: Demo: inserted 3 fake leads
+2026-06-01 08:28:41,775 [INFO] stage1_scraper: DEMO MODE — inserting 3 fake leads for segment: CTO healthcare India
+2026-06-01 08:28:41,788 [INFO] stage1_scraper: Demo: inserted 3 fake leads
+2026-06-01 08:30:31,734 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-01 08:30:35,615 [INFO] message_generator: Groq used 323 tokens (model: llama-3.1-8b-instant)
+2026-06-01 08:30:35,615 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-01 08:30:39,793 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — subject: 'Enhancing Sales Efficiency for MedPlus Solutions'
+2026-06-01 15:10:02,532 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CEO fintech India', limit=3
+2026-06-01 15:10:02,532 [INFO] stage1_scraper: Keywords: 'CEO fintech' | Country: 'India'
+2026-06-01 15:10:02,532 [INFO] stage1_scraper: Calling Apify: https://api.apify.com/v2/acts/get-leads/linkedin-scraper/runs
+2026-06-01 15:10:02,532 [INFO] stage1_scraper: Launching actor...
+2026-06-01 15:10:04,120 [ERROR] stage1_scraper: Failed to start actor: 404 {
+  "error": {
+    "type": "page-not-found",
+    "message": "We have bad news: there is no API endpoint at this URL. Did you specify it correctly?"
+  }
+}
+2026-06-01 15:10:04,124 [WARNING] stage1_scraper: No profiles returned. Check Apify token and actor permissions.
+2026-06-01 15:19:16,091 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CEO fintech India', limit=3
+2026-06-01 15:19:16,091 [INFO] stage1_scraper: Keywords: 'CEO fintech' | Country: 'India'
+2026-06-01 15:19:16,091 [INFO] stage1_scraper: Calling Apify: https://api.apify.com/v2/acts/2atkKH5LuF2AAPp3N/runs
+2026-06-01 15:19:16,091 [INFO] stage1_scraper: Launching actor...
+2026-06-01 15:19:17,715 [INFO] stage1_scraper: Apify run started: c9plK4kIeJlAvTVcE
+2026-06-01 15:19:24,125 [INFO] stage1_scraper: Run status: RUNNING (attempt 1)
+2026-06-01 15:19:30,688 [INFO] stage1_scraper: Run status: SUCCEEDED (attempt 2)
+2026-06-01 15:19:32,124 [INFO] stage1_scraper: Fetched 3 profiles from Apify
+2026-06-01 15:19:32,137 [INFO] stage1_scraper: Saved #1: Paroma Chatterjee @  — CEO
+2026-06-01 15:19:32,144 [INFO] stage1_scraper: Saved #2: Mohammed Riaz @  — 
+2026-06-01 15:19:32,150 [INFO] stage1_scraper: Saved #3: Imran Sable @  — 
+2026-06-01 15:19:32,150 [INFO] stage1_scraper: Stage 1 done — 3 new leads saved out of 3 fetched
+2026-06-01 15:19:32,157 [DEBUG] apollo_enricher: Apollo skipped for Paroma Chatterjee — using Hunter as primary
+2026-06-01 15:19:34,779 [DEBUG] hunter_enricher: Hunter: no domain found for company '', skipping
+2026-06-01 15:19:36,780 [DEBUG] apollo_enricher: Apollo skipped for Mohammed Riaz — using Hunter as primary
+2026-06-01 15:19:40,608 [DEBUG] hunter_enricher: Hunter: no domain found for company '', skipping
+2026-06-01 15:19:42,609 [DEBUG] apollo_enricher: Apollo skipped for Imran Sable — using Hunter as primary
+2026-06-01 15:19:45,727 [DEBUG] hunter_enricher: Hunter: no domain found for company '', skipping
+2026-06-01 15:42:57,751 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CEO fintech India', limit=3
+2026-06-01 15:42:57,759 [INFO] stage1_scraper: Keywords: 'CEO fintech' | Country: 'India'
+2026-06-01 15:42:57,759 [INFO] stage1_scraper: Calling Apify: https://api.apify.com/v2/acts/2atkKH5LuF2AAPp3N/runs
+2026-06-01 15:42:57,759 [INFO] stage1_scraper: Launching actor...
+2026-06-01 15:42:59,850 [INFO] stage1_scraper: Apify run started: 8bTcwmeZVxhwTEGa4
+2026-06-01 15:43:06,394 [INFO] stage1_scraper: Run status: RUNNING (attempt 1)
+2026-06-01 15:43:13,387 [INFO] stage1_scraper: Run status: SUCCEEDED (attempt 2)
+2026-06-01 15:43:15,200 [INFO] stage1_scraper: Fetched 3 profiles from Apify
+2026-06-01 15:43:15,206 [INFO] stage1_scraper: Raw profile fields: ['mode', 'id', 'name', 'headline', 'location', 'url', 'current_title', 'current_company', 'source', 'picture_url', 'premium', 'open_profile', 'connections_count', 'follower_count', 'verified', 'influencer', 'scraped_at']
+2026-06-01 15:43:15,207 [INFO] stage1_scraper: Raw profile data: {'mode': 'search', 'id': None, 'name': 'Paroma Chatterjee', 'headline': 'CEO', 'location': None, 'url': 'https://www.linkedin.com/in/paroma-chatterjee-503193', 'current_title': 'CEO', 'current_company': None, 'source': 'serp', 'picture_url': None, 'premium': False, 'open_profile': False, 'connections_count': None, 'follower_count': None, 'verified': False, 'influencer': False, 'scraped_at': '2026-06-01T10:13:03.929Z'}
+2026-06-01 15:43:15,249 [INFO] stage1_scraper: Saved #1: Paroma Chatterjee @ CEO — CEO
+2026-06-01 15:43:15,250 [INFO] stage1_scraper: Raw profile fields: ['mode', 'id', 'name', 'headline', 'location', 'url', 'current_title', 'current_company', 'source', 'picture_url', 'premium', 'open_profile', 'connections_count', 'follower_count', 'verified', 'influencer', 'scraped_at']
+2026-06-01 15:43:15,250 [INFO] stage1_scraper: Raw profile data: {'mode': 'search', 'id': None, 'name': 'Mohammed Riaz', 'headline': None, 'location': None, 'url': 'https://www.linkedin.com/in/mohammed-riaz-70691ab', 'current_title': None, 'current_company': None, 'source': 'serp', 'picture_url': None, 'premium': False, 'open_profile': False, 'connections_count': None, 'follower_count': None, 'verified': False, 'influencer': False, 'scraped_at': '2026-06-01T10:13:03.929Z'}
+2026-06-01 15:43:15,255 [INFO] stage1_scraper: Saved #2: Mohammed Riaz @  — 
+2026-06-01 15:43:15,256 [INFO] stage1_scraper: Raw profile fields: ['mode', 'id', 'name', 'headline', 'location', 'url', 'current_title', 'current_company', 'source', 'picture_url', 'premium', 'open_profile', 'connections_count', 'follower_count', 'verified', 'influencer', 'scraped_at']
+2026-06-01 15:43:15,256 [INFO] stage1_scraper: Raw profile data: {'mode': 'search', 'id': None, 'name': 'Imran Sable', 'headline': None, 'location': None, 'url': 'https://www.linkedin.com/in/imran-sable-33b191160', 'current_title': None, 'current_company': None, 'source': 'serp', 'picture_url': None, 'premium': False, 'open_profile': False, 'connections_count': None, 'follower_count': None, 'verified': False, 'influencer': False, 'scraped_at': '2026-06-01T10:13:03.929Z'}
+2026-06-01 15:43:15,265 [INFO] stage1_scraper: Saved #3: Imran Sable @  — 
+2026-06-01 15:43:15,265 [INFO] stage1_scraper: Stage 1 done — 3 new leads saved out of 3 fetched
+2026-06-01 15:50:44,464 [INFO] stage1_scraper: Starting LinkedIn scrape: segment='CEO fintech India', limit=3
+2026-06-01 15:50:44,465 [INFO] stage1_scraper: Keywords: 'CEO fintech' | Country: 'India'
+2026-06-01 15:50:44,465 [INFO] stage1_scraper: Calling Apify: https://api.apify.com/v2/acts/2atkKH5LuF2AAPp3N/runs
+2026-06-01 15:50:44,465 [INFO] stage1_scraper: Launching actor...
+2026-06-01 15:50:46,790 [INFO] stage1_scraper: Apify run started: q79REmYnQtfN3u4CX
+2026-06-01 15:50:53,445 [INFO] stage1_scraper: Run status: RUNNING (attempt 1)
+2026-06-01 15:51:00,308 [INFO] stage1_scraper: Run status: RUNNING (attempt 2)
+2026-06-01 15:51:07,375 [INFO] stage1_scraper: Run status: RUNNING (attempt 3)
+2026-06-01 15:51:14,236 [INFO] stage1_scraper: Run status: RUNNING (attempt 4)
+2026-06-01 15:51:21,308 [INFO] stage1_scraper: Run status: RUNNING (attempt 5)
+2026-06-01 15:51:28,162 [INFO] stage1_scraper: Run status: RUNNING (attempt 6)
+2026-06-01 15:51:35,125 [INFO] stage1_scraper: Run status: RUNNING (attempt 7)
+2026-06-01 15:51:41,781 [INFO] stage1_scraper: Run status: RUNNING (attempt 8)
+2026-06-01 15:51:48,645 [INFO] stage1_scraper: Run status: RUNNING (attempt 9)
+2026-06-01 15:51:55,603 [INFO] stage1_scraper: Run status: RUNNING (attempt 10)
+2026-06-01 15:52:02,259 [INFO] stage1_scraper: Run status: SUCCEEDED (attempt 11)
+2026-06-01 15:52:03,898 [INFO] stage1_scraper: Fetched 3 profiles from Apify
+2026-06-01 15:52:03,915 [INFO] stage1_scraper: Saved #1: Jim Tousignant @ Fintech Studios — Founder & CEO FinTech Studios
+2026-06-01 15:52:03,922 [INFO] stage1_scraper: Saved #2: Paroma Chatterjee @ Transforming the Indian Fintech industry — CEO - Revolut India | Transforming the Indian Fintech industry
+2026-06-01 15:52:03,927 [INFO] stage1_scraper: Saved #3: Tashwinder Singh @ Niyogin Fintech — MD & CEO at Niyogin Fintech |
+2026-06-01 15:52:03,928 [INFO] stage1_scraper: Stage 1 done — 3 new leads saved out of 3 fetched
+2026-06-01 15:52:03,934 [DEBUG] apollo_enricher: Apollo skipped for Jim Tousignant — using Hunter as primary
+2026-06-01 15:52:07,588 [DEBUG] hunter_enricher: Hunter found domain for 'Fintech Studios': fintechstudios.com
+2026-06-01 15:52:09,837 [INFO] hunter_enricher: Hunter found email for Jim Tousignant: jim@fintechstudios.com (confidence: 96%)
+2026-06-01 15:52:11,851 [DEBUG] apollo_enricher: Apollo skipped for Paroma Chatterjee — using Hunter as primary
+2026-06-01 15:52:13,934 [DEBUG] hunter_enricher: Hunter: no domain found for company 'Transforming the Indian Fintech industry', skipping
+2026-06-01 15:52:15,936 [DEBUG] apollo_enricher: Apollo skipped for Tashwinder Singh — using Hunter as primary
+2026-06-01 15:52:17,517 [DEBUG] hunter_enricher: Hunter found domain for 'Niyogin Fintech': adiyogifintech.com
+2026-06-01 15:52:22,493 [DEBUG] hunter_enricher: Hunter: no email found for Tashwinder Singh
+2026-06-01 15:52:24,517 [INFO] message_generator: Generating email message for: Jim Tousignant (provider: groq)
+2026-06-01 15:52:27,761 [INFO] message_generator: Groq used 340 tokens (model: llama-3.1-8b-instant)
+2026-06-01 15:52:27,762 [INFO] message_generator: Message generated for Jim Tousignant (email)
+2026-06-11 13:31:14,137 [INFO] tracker: Added column: tracking_id
+2026-06-11 13:31:14,146 [INFO] tracker: Added column: opened_at
+2026-06-11 13:31:14,153 [INFO] tracker: Added column: replied_at
+2026-06-11 13:31:14,156 [INFO] tracker: Added column: reply_text
+2026-06-11 13:31:14,166 [INFO] tracker: Added column: delivered_at
+2026-06-11 13:31:14,170 [INFO] tracker: Added column: failed_reason
+2026-06-11 13:31:14,174 [INFO] tracker: Added column: open_count
+2026-06-11 13:31:14,178 [INFO] tracker: Added column: click_count
+2026-06-11 13:31:14,183 [INFO] tracker: Tracking DB initialised.
+2026-06-11 13:32:02,098 [INFO] tracker: Tracking DB initialised.
+2026-06-11 13:32:58,321 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-11 13:32:58,344 [INFO] stage1_scraper: Demo: inserted 5 fake leads
+2026-06-11 13:35:22,445 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-11 13:35:25,544 [INFO] message_generator: Groq used 320 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:35:25,544 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-11 13:35:25,551 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-11 13:35:26,392 [INFO] message_generator: Groq used 334 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:35:26,392 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-11 13:35:26,409 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-11 13:35:27,590 [INFO] message_generator: Groq used 318 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:35:27,590 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-11 13:35:27,605 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-11 13:35:28,596 [INFO] message_generator: Groq used 320 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:35:28,597 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-11 13:35:28,608 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-11 13:35:29,418 [INFO] message_generator: Groq used 313 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:35:29,418 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-11 13:36:07,613 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-11 13:36:09,772 [INFO] message_generator: Groq used 325 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:36:09,773 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-11 13:36:09,806 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-11 13:36:10,995 [INFO] message_generator: Groq used 324 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:36:10,995 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-11 13:36:11,012 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-11 13:36:11,914 [INFO] message_generator: Groq used 309 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:36:11,914 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-11 13:36:11,932 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-11 13:36:13,363 [INFO] message_generator: Groq used 311 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:36:13,364 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-11 13:36:13,384 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-11 13:36:14,679 [INFO] message_generator: Groq used 315 tokens (model: llama-3.1-8b-instant)
+2026-06-11 13:36:14,680 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-11 13:36:52,409 [INFO] tracker: Added column: tracking_id
+2026-06-11 13:36:52,415 [INFO] tracker: Added column: opened_at
+2026-06-11 13:36:52,422 [INFO] tracker: Added column: replied_at
+2026-06-11 13:36:52,429 [INFO] tracker: Added column: reply_text
+2026-06-11 13:36:52,435 [INFO] tracker: Added column: delivered_at
+2026-06-11 13:36:52,443 [INFO] tracker: Added column: failed_reason
+2026-06-11 13:36:52,448 [INFO] tracker: Added column: open_count
+2026-06-11 13:36:52,454 [INFO] tracker: Added column: click_count
+2026-06-11 13:36:52,461 [INFO] tracker: Tracking DB initialised.
+2026-06-12 15:45:33,062 [INFO] tracking_server: ngrok tunnel started: https://immunity-gender-chute.ngrok-free.dev
+2026-06-12 15:45:33,071 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-12 15:45:33,099 [INFO] gmail_poller: Gmail reply poller started. Checking every 5 minutes...
+2026-06-12 15:45:33,099 [INFO] gmail_poller: Gmail poller running in background thread
+2026-06-12 15:45:33,542 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 16:33:02,142 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 16:38:02,151 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 16:43:03,278 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 16:48:03,316 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 16:53:03,328 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 16:58:03,339 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 17:03:03,348 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 17:08:03,373 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 17:08:32,420 [INFO] tracking_server: ngrok tunnel started: https://immunity-gender-chute.ngrok-free.dev
+2026-06-12 17:08:32,423 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-12 17:08:32,435 [INFO] gmail_poller: Gmail reply poller started. Checking every 5 minutes...
+2026-06-12 17:08:32,436 [INFO] gmail_poller: Gmail poller running in background thread
+2026-06-12 17:08:32,885 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 17:11:00,503 [INFO] tracking_server: WhatsApp webhook verified successfully!
+2026-06-12 17:13:32,894 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 17:14:07,079 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-12 17:14:10,821 [INFO] message_generator: Groq used 321 tokens (model: llama-3.1-8b-instant)
+2026-06-12 17:14:10,821 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-12 17:14:10,834 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-12 17:14:11,663 [INFO] message_generator: Groq used 320 tokens (model: llama-3.1-8b-instant)
+2026-06-12 17:14:11,663 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-12 17:14:11,671 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-12 17:14:12,704 [INFO] message_generator: Groq used 325 tokens (model: llama-3.1-8b-instant)
+2026-06-12 17:14:12,705 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-12 17:14:12,721 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-12 17:14:13,967 [INFO] message_generator: Groq used 325 tokens (model: llama-3.1-8b-instant)
+2026-06-12 17:14:13,967 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-12 17:14:13,983 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-12 17:14:15,181 [INFO] message_generator: Groq used 314 tokens (model: llama-3.1-8b-instant)
+2026-06-12 17:14:15,182 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-12 17:15:00,651 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:15:12,462 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:16:28,711 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:16:32,353 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:16:49,339 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:16:54,012 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:17:37,249 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:17:48,237 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:18:24,783 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:18:30,350 [INFO] tracker: Tracking DB initialised.
+2026-06-12 17:18:32,907 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 17:18:34,113 [INFO] tracker: Tracking DB initialised.
+2026-06-12 19:35:07,941 [ERROR] gmail_poller: Gmail reply check failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-12 19:40:09,798 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 19:45:09,824 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 19:50:09,909 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 19:55:09,963 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 20:00:09,980 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 20:05:09,992 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 20:17:31,303 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 20:22:31,314 [DEBUG] gmail_poller: No sent messages to check for replies
+2026-06-12 21:15:01,616 [ERROR] gmail_poller: Gmail reply check failed: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-14 10:52:57,538 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-14 10:52:57,556 [INFO] stage1_scraper: Demo: inserted 5 fake leads
+2026-06-14 10:53:43,390 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-14 10:53:46,009 [INFO] message_generator: Groq used 337 tokens (model: llama-3.1-8b-instant)
+2026-06-14 10:53:46,010 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-14 10:53:46,014 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-14 10:53:47,674 [INFO] message_generator: Groq used 314 tokens (model: llama-3.1-8b-instant)
+2026-06-14 10:53:47,675 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-14 10:53:47,687 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-14 10:53:48,490 [INFO] message_generator: Groq used 322 tokens (model: llama-3.1-8b-instant)
+2026-06-14 10:53:48,492 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-14 10:53:48,501 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-14 10:53:49,235 [INFO] message_generator: Groq used 318 tokens (model: llama-3.1-8b-instant)
+2026-06-14 10:53:49,236 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-14 10:53:49,252 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-14 10:53:50,193 [INFO] message_generator: Groq used 320 tokens (model: llama-3.1-8b-instant)
+2026-06-14 10:53:50,193 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-14 11:00:11,855 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-14 11:00:13,764 [INFO] message_generator: Groq used 315 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:00:13,764 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-14 11:00:13,771 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-14 11:00:14,564 [INFO] message_generator: Groq used 335 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:00:14,564 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-14 11:00:14,569 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-14 11:00:15,355 [INFO] message_generator: Groq used 313 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:00:15,356 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-14 11:00:15,366 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-14 11:00:16,031 [INFO] message_generator: Groq used 318 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:00:16,031 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-14 11:00:16,058 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-14 11:00:16,757 [INFO] message_generator: Groq used 308 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:00:16,757 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-14 11:03:51,645 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-14 11:03:53,625 [INFO] message_generator: Groq used 337 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:03:53,626 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-14 11:03:53,634 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-14 11:03:54,454 [INFO] message_generator: Groq used 336 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:03:54,454 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-14 11:03:54,467 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-14 11:03:55,245 [INFO] message_generator: Groq used 331 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:03:55,245 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-14 11:03:55,256 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-14 11:03:56,030 [INFO] message_generator: Groq used 315 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:03:56,030 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-14 11:03:56,041 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-14 11:03:56,924 [INFO] message_generator: Groq used 328 tokens (model: llama-3.1-8b-instant)
+2026-06-14 11:03:56,925 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-14 14:33:54,203 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-14 14:33:57,868 [INFO] message_generator: Groq used 324 tokens (model: llama-3.1-8b-instant)
+2026-06-14 14:33:57,868 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-14 14:34:03,484 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Boosting Efficiency at HealthTech India with YourCompany' [tracking #16]
+2026-06-14 14:34:33,495 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-14 14:34:35,643 [INFO] message_generator: Groq used 311 tokens (model: llama-3.1-8b-instant)
+2026-06-14 14:34:35,645 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-14 14:34:40,554 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Efficiency at MedPlus Solutions' [tracking #17]
+2026-06-14 14:35:10,565 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-14 14:35:12,605 [INFO] message_generator: Groq used 336 tokens (model: llama-3.1-8b-instant)
+2026-06-14 14:35:12,606 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-14 14:35:16,337 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Opportunities with CareFirst Digital' [tracking #18]
+2026-06-14 14:35:46,359 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-14 14:35:47,782 [INFO] message_generator: Groq used 307 tokens (model: llama-3.1-8b-instant)
+2026-06-14 14:35:47,783 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-14 14:35:53,066 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Efficiency at Apollo HealthCare' [tracking #19]
+2026-06-14 14:36:23,077 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-14 14:36:25,623 [INFO] message_generator: Groq used 316 tokens (model: llama-3.1-8b-instant)
+2026-06-14 14:36:25,641 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-14 14:36:30,950 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Automating Sales Workflows at Practo' [tracking #20]
+2026-06-14 22:40:52,431 [INFO] tracker: Added column: tracking_id
+2026-06-14 22:40:52,529 [INFO] tracker: Added column: opened_at
+2026-06-14 22:40:52,542 [INFO] tracker: Added column: replied_at
+2026-06-14 22:40:52,663 [INFO] tracker: Added column: reply_text
+2026-06-14 22:40:52,667 [INFO] tracker: Added column: delivered_at
+2026-06-14 22:40:52,672 [INFO] tracker: Added column: failed_reason
+2026-06-14 22:40:52,680 [INFO] tracker: Added column: open_count
+2026-06-14 22:40:52,686 [INFO] tracker: Added column: click_count
+2026-06-14 22:40:52,694 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:41:11,346 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:41:30,896 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:41:54,643 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:41:58,519 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:42:02,111 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:42:22,163 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:42:25,287 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:42:26,879 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:44:14,538 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:44:19,800 [INFO] tracker: Tracking DB initialised.
+2026-06-14 22:51:03,225 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:07:05,693 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:07:10,993 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:07:30,502 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:07:33,345 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:07:38,469 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:07:39,488 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:07:55,423 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:08:02,930 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:08:07,279 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:08:10,672 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:08:12,441 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:08:26,513 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:09:28,242 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:09:38,819 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:09:41,379 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:09:44,430 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:10:41,055 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:10:43,180 [INFO] tracker: Tracking DB initialised.
+2026-06-15 14:10:46,059 [INFO] tracker: Tracking DB initialised.
+2026-06-15 22:48:56,692 [INFO] tracker: Tracking DB initialised.
+2026-06-15 22:49:01,039 [INFO] tracker: Tracking DB initialised.
+2026-06-15 22:49:09,210 [INFO] tracker: Tracking DB initialised.
+2026-06-15 22:49:36,127 [INFO] tracker: Tracking DB initialised.
+2026-06-16 06:53:03,841 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 06:53:03,851 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 06:53:03,858 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-16 06:53:05,120 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 06:53:26,563 [INFO] tracking_server: AUTO: Email reply detected from juneadjunead84@gmail.com
+2026-06-16 06:53:26,906 [INFO] tracking_server: AUTO: Email reply detected from juneadjunead84@gmail.com
+2026-06-16 06:53:27,316 [INFO] tracking_server: AUTO: Email reply detected from juneadjunead84@gmail.com
+2026-06-16 06:53:28,235 [INFO] tracking_server: AUTO: Email reply detected from juneadjunead84@gmail.com
+2026-06-16 06:53:28,636 [INFO] tracking_server: AUTO: Email reply detected from juneadjunead84@gmail.com
+2026-06-16 07:10:50,447 [INFO] stage1_scraper: DEMO MODE — inserting 3 fake leads for segment: CTO healthcare India
+2026-06-16 07:10:50,460 [INFO] stage1_scraper: Demo: inserted 3 fake leads
+2026-06-16 07:13:34,797 [ERROR] tracking_server: Gmail poll error: no such column: m.replied_at
+2026-06-16 07:18:34,809 [ERROR] tracking_server: Gmail poll error: no such column: m.replied_at
+2026-06-16 07:23:34,823 [ERROR] tracking_server: Gmail poll error: no such column: m.replied_at
+2026-06-16 07:28:34,850 [ERROR] tracking_server: Gmail poll error: no such column: m.replied_at
+2026-06-16 07:34:42,339 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-16 07:34:42,384 [INFO] stage1_scraper: Demo: inserted 2 fake leads
+2026-06-16 07:34:42,390 [DEBUG] apollo_enricher: Apollo skipped for Priya Sharma — using Hunter as primary
+2026-06-16 07:34:44,274 [DEBUG] hunter_enricher: Hunter found domain for 'HealthTech India': healthtechindia.com
+2026-06-16 07:34:45,296 [DEBUG] hunter_enricher: Hunter: no email found for Priya Sharma
+2026-06-16 07:34:46,298 [DEBUG] apollo_enricher: Apollo skipped for Arjun Mehta — using Hunter as primary
+2026-06-16 07:34:47,960 [DEBUG] hunter_enricher: Hunter found domain for 'MedPlus Solutions': medpluspr.com
+2026-06-16 07:34:49,602 [INFO] hunter_enricher: Hunter found email for Arjun Mehta: arjun@medpluspr.com (confidence: 85%)
+2026-06-16 07:34:50,618 [DEBUG] apollo_enricher: Apollo skipped for Sunita Rao — using Hunter as primary
+2026-06-16 07:34:53,080 [DEBUG] hunter_enricher: Hunter: no domain found for company 'CareFirst Digital', skipping
+2026-06-16 07:34:54,081 [DEBUG] apollo_enricher: Apollo skipped for Vikram Nair — using Hunter as primary
+2026-06-16 07:34:55,701 [DEBUG] hunter_enricher: Hunter found domain for 'Apollo HealthCare': apollohealthcare.com
+2026-06-16 07:34:57,144 [DEBUG] hunter_enricher: Hunter: no email found for Vikram Nair
+2026-06-16 07:34:58,146 [DEBUG] apollo_enricher: Apollo skipped for Deepa Krishnan — using Hunter as primary
+2026-06-16 07:34:59,843 [DEBUG] hunter_enricher: Hunter found domain for 'Practo Technologies': pratititech.com
+2026-06-16 07:35:07,724 [DEBUG] hunter_enricher: Hunter: no email found for Deepa Krishnan
+2026-06-16 07:35:08,785 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-16 07:35:14,404 [INFO] message_generator: Groq used 335 tokens (model: llama-3.1-8b-instant)
+2026-06-16 07:35:14,405 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-16 07:35:18,575 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Efficiency in Sales at MedPlus Solutions?' [tracking #1]
+2026-06-16 07:38:07,009 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 07:38:07,014 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 07:38:07,038 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-16 07:38:07,398 [INFO] tracking_server: Checking replies for 1 sent emails...
+2026-06-16 07:43:30,392 [INFO] tracking_server: Checking replies for 1 sent emails...
+2026-06-16 07:48:53,776 [INFO] tracking_server: Checking replies for 1 sent emails...
+2026-06-16 07:54:22,480 [INFO] tracking_server: Checking replies for 1 sent emails...
+2026-06-16 07:55:58,723 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-16 07:55:58,758 [INFO] stage1_scraper: Demo: inserted 5 fake leads
+2026-06-16 08:10:05,577 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 08:10:05,578 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 08:10:05,580 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-16 08:10:05,929 [ERROR] tracking_server: Gmail poll error: no such table: messages
+2026-06-16 08:10:36,131 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-16 08:10:36,152 [INFO] stage1_scraper: Demo: inserted 5 fake leads
+2026-06-16 10:51:34,611 [ERROR] tracking_server: Gmail poll error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-06-16 12:32:58,408 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 12:32:58,410 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-16 12:32:58,417 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-16 12:33:35,410 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-16 12:33:35,417 [INFO] stage1_scraper: Demo: inserted 5 fake leads
+2026-06-16 12:33:49,420 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-16 12:33:52,556 [INFO] message_generator: Groq used 331 tokens (model: llama-3.1-8b-instant)
+2026-06-16 12:33:52,557 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-16 12:33:56,933 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Automation Solutions for HealthTech India' [tracking #1]
+2026-06-16 12:34:26,956 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-16 12:34:28,476 [INFO] message_generator: Groq used 327 tokens (model: llama-3.1-8b-instant)
+2026-06-16 12:34:28,477 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-16 12:34:32,876 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Boosting Sales Efficiency at MedPlus Solutions' [tracking #2]
+2026-06-16 12:35:02,901 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-16 12:35:05,268 [INFO] message_generator: Groq used 347 tokens (model: llama-3.1-8b-instant)
+2026-06-16 12:35:05,270 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-16 12:35:08,614 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Automated Sales Workflows for CareFirst Digital' [tracking #3]
+2026-06-16 12:35:38,632 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-16 12:35:40,258 [INFO] message_generator: Groq used 310 tokens (model: llama-3.1-8b-instant)
+2026-06-16 12:35:40,258 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-16 12:35:44,045 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Automation Opportunities at Apollo HealthCare' [tracking #4]
+2026-06-16 12:36:14,056 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-16 12:36:15,380 [INFO] message_generator: Groq used 321 tokens (model: llama-3.1-8b-instant)
+2026-06-16 12:36:15,381 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-16 12:36:19,157 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Streamlining Sales Workflows at Practo Technologies' [tracking #5]
+2026-06-16 12:37:58,918 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 12:43:20,222 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 12:48:42,277 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 12:54:07,258 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 12:59:28,661 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 13:04:50,897 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 13:10:15,112 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 13:17:22,518 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 13:22:45,900 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:20:12,034 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:25:33,695 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:30:57,899 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:36:22,258 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:41:46,737 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:47:10,860 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:52:29,975 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 14:57:50,998 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 15:03:12,929 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 15:21:41,261 [ERROR] tracking_server: Gmail poll error: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-16 15:26:42,554 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 15:32:01,679 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 15:37:21,336 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 15:42:41,346 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 15:48:00,354 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 16:33:30,153 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 16:38:48,697 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 16:44:08,836 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 16:49:32,378 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 16:54:56,602 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 17:00:18,642 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 17:05:41,095 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 17:10:59,884 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 17:16:22,333 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 17:21:44,009 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 17:27:07,770 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 19:28:23,010 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 19:33:45,538 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 19:39:10,506 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 19:44:32,820 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 19:49:58,249 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 19:55:20,895 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 20:00:44,818 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 20:06:08,814 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-16 22:47:33,058 [ERROR] tracking_server: Gmail poll error: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-17 08:43:00,454 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-17 08:43:00,459 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-17 08:43:00,464 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-17 08:43:01,827 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 08:43:39,366 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-17 08:43:39,378 [INFO] stage1_scraper: Demo: inserted 5 fake leads
+2026-06-17 08:43:50,583 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-17 08:43:54,322 [INFO] message_generator: Groq used 312 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:43:54,322 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-17 08:43:58,821 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Automating Sales Workflows for HealthTech India' [tracking #1]
+2026-06-17 08:44:28,832 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-17 08:44:29,947 [INFO] message_generator: Groq used 322 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:44:29,948 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-17 08:44:34,560 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Ways to Optimize Sales Workflows at MedPlus Solutions' [tracking #2]
+2026-06-17 08:45:04,588 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-17 08:45:05,608 [INFO] message_generator: Groq used 330 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:45:05,608 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-17 08:45:09,273 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Automation Opportunities at CareFirst Digital' [tracking #3]
+2026-06-17 08:45:39,284 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-17 08:45:40,048 [INFO] message_generator: Groq used 327 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:45:40,048 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-17 08:45:43,253 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Sales Automation for Apollo HealthCare' [tracking #4]
+2026-06-17 08:46:13,265 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-17 08:46:14,608 [INFO] message_generator: Groq used 306 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:46:14,609 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-17 08:46:17,924 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Streamlining Sales Workflows at Practo Technologies' [tracking #5]
+2026-06-17 08:48:29,668 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 08:53:52,838 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 08:56:41,911 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-17 08:56:44,284 [INFO] message_generator: Groq used 317 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:56:44,285 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-17 08:56:48,265 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Optimizing Sales Workflows at HealthTech India' [tracking #6]
+2026-06-17 08:57:18,290 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-17 08:57:19,096 [INFO] message_generator: Groq used 316 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:57:19,097 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-17 08:57:23,694 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Sales Efficiency at MedPlus Solutions' [tracking #7]
+2026-06-17 08:57:53,712 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-17 08:57:54,622 [INFO] message_generator: Groq used 324 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:57:54,623 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-17 08:57:58,246 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Automating Sales Workflows for CareFirst Digital' [tracking #8]
+2026-06-17 08:58:28,265 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-17 08:58:29,029 [INFO] message_generator: Groq used 327 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:58:29,030 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-17 08:58:32,920 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Automating Sales Workflows at Apollo HealthCare' [tracking #9]
+2026-06-17 08:59:02,946 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-17 08:59:03,744 [INFO] message_generator: Groq used 326 tokens (model: llama-3.1-8b-instant)
+2026-06-17 08:59:03,744 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-17 08:59:07,632 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Enhancing Sales Efficiency at Practo Technologies' [tracking #10]
+2026-06-17 08:59:16,832 [INFO] tracking_server: Checking replies for 4 sent emails...
+2026-06-17 09:27:43,073 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 09:27:44,015 [ERROR] tracking_server: Gmail poll error: Unable to find the server at gmail.googleapis.com
+2026-06-17 09:31:37,432 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-17 09:31:37,435 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-17 09:31:37,468 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-17 09:31:37,843 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 09:37:00,696 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 09:42:26,311 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 09:47:48,726 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 09:53:13,094 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 10:33:23,592 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 10:33:24,328 [ERROR] tracking_server: Gmail poll error: Unable to find the server at gmail.googleapis.com
+2026-06-17 11:00:11,648 [ERROR] tracking_server: Gmail poll error: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-17 11:59:58,723 [ERROR] tracking_server: Gmail poll error: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-17 14:23:56,065 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 14:29:15,481 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 14:29:40,231 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-17 14:29:40,232 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-17 14:29:40,233 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-17 14:29:40,741 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 14:30:09,927 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-17 14:30:12,702 [INFO] message_generator: Groq used 323 tokens (model: llama-3.1-8b-instant)
+2026-06-17 14:30:12,703 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-17 14:30:12,714 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/11
+2026-06-17 14:30:12,715 [INFO] email_sender: Tracking pixel embedded for msg #11
+2026-06-17 14:30:17,094 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Efficiency at HealthTech India' [tracking #11]
+2026-06-17 14:30:47,109 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-17 14:30:48,230 [INFO] message_generator: Groq used 342 tokens (model: llama-3.1-8b-instant)
+2026-06-17 14:30:48,231 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-17 14:30:48,244 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/12
+2026-06-17 14:30:48,244 [INFO] email_sender: Tracking pixel embedded for msg #12
+2026-06-17 14:30:52,115 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Sales Efficiency at MedPlus Solutions' [tracking #12]
+2026-06-17 14:31:22,128 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-17 14:31:23,041 [INFO] message_generator: Groq used 332 tokens (model: llama-3.1-8b-instant)
+2026-06-17 14:31:23,042 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-17 14:31:23,053 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/13
+2026-06-17 14:31:23,054 [INFO] email_sender: Tracking pixel embedded for msg #13
+2026-06-17 14:31:27,136 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Automating Sales Workflows at CareFirst Digital' [tracking #13]
+2026-06-17 14:31:57,150 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-17 14:31:58,272 [INFO] message_generator: Groq used 325 tokens (model: llama-3.1-8b-instant)
+2026-06-17 14:31:58,272 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-17 14:31:58,285 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/14
+2026-06-17 14:31:58,285 [INFO] email_sender: Tracking pixel embedded for msg #14
+2026-06-17 14:32:02,466 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Sales Efficiency at Apollo HealthCare' [tracking #14]
+2026-06-17 14:32:32,479 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-17 14:32:33,492 [INFO] message_generator: Groq used 305 tokens (model: llama-3.1-8b-instant)
+2026-06-17 14:32:33,492 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-17 14:32:33,504 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/15
+2026-06-17 14:32:33,504 [INFO] email_sender: Tracking pixel embedded for msg #15
+2026-06-17 14:32:36,973 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Efficient Sales Workflows' [tracking #15]
+2026-06-17 14:35:03,289 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 14:40:26,779 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 14:45:49,666 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 14:51:12,212 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 15:24:08,920 [ERROR] tracking_server: Gmail poll error: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-06-17 19:26:48,809 [ERROR] tracking_server: Gmail poll error: HTTPSConnectionPool(host='oauth2.googleapis.com', port=443): Max retries exceeded with url: /token (Caused by NameResolutionError("HTTPSConnection(host='oauth2.googleapis.com', port=443): Failed to resolve 'oauth2.googleapis.com' ([Errno 11001] getaddrinfo failed)"))
+2026-06-17 19:31:50,465 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 19:37:15,592 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 19:42:39,425 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 19:48:01,008 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 19:53:22,210 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 19:58:44,833 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 20:04:08,544 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 20:09:38,175 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 20:15:09,544 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-17 20:20:35,172 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 10:34:50,021 [INFO] tracking_server: ngrok tunnel: https://immunity-gender-chute.ngrok-free.dev
+2026-06-18 10:34:50,026 [INFO] tracking_server: Public URL saved: https://immunity-gender-chute.ngrok-free.dev
+2026-06-18 10:34:50,048 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-18 10:34:52,782 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 10:35:28,560 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-18 10:35:33,081 [INFO] message_generator: Groq used 337 tokens (model: llama-3.1-8b-instant)
+2026-06-18 10:35:33,082 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-18 10:35:33,137 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/16
+2026-06-18 10:35:33,137 [INFO] email_sender: Tracking pixel embedded for msg #16
+2026-06-18 10:35:36,093 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Boost Efficiency at HealthTech India' [tracking #16]
+2026-06-18 10:36:06,108 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-18 10:36:07,270 [INFO] message_generator: Groq used 330 tokens (model: llama-3.1-8b-instant)
+2026-06-18 10:36:07,271 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-18 10:36:07,295 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/17
+2026-06-18 10:36:07,296 [INFO] email_sender: Tracking pixel embedded for msg #17
+2026-06-18 10:36:10,021 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Efficient Sales Workflows for MedPlus Solutions' [tracking #17]
+2026-06-18 10:36:40,044 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-18 10:36:41,167 [INFO] message_generator: Groq used 323 tokens (model: llama-3.1-8b-instant)
+2026-06-18 10:36:41,168 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-18 10:36:41,187 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/18
+2026-06-18 10:36:41,187 [INFO] email_sender: Tracking pixel embedded for msg #18
+2026-06-18 10:36:43,999 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Automation Possibilities for CareFirst Digital' [tracking #18]
+2026-06-18 10:37:14,012 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-18 10:37:15,185 [INFO] message_generator: Groq used 324 tokens (model: llama-3.1-8b-instant)
+2026-06-18 10:37:15,187 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-18 10:37:15,215 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/19
+2026-06-18 10:37:15,216 [INFO] email_sender: Tracking pixel embedded for msg #19
+2026-06-18 10:37:17,921 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Efficient Sales Operations for Apollo HealthCare' [tracking #19]
+2026-06-18 10:37:47,928 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-18 10:37:48,644 [INFO] message_generator: Groq used 325 tokens (model: llama-3.1-8b-instant)
+2026-06-18 10:37:48,645 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-18 10:37:48,659 [INFO] email_sender: Pixel URL: https://immunity-gender-chute.ngrok-free.dev/track/open/20
+2026-06-18 10:37:48,660 [INFO] email_sender: Tracking pixel embedded for msg #20
+2026-06-18 10:37:51,263 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Streamlining Sales Workflows at Practo Technologies' [tracking #20]
+2026-06-18 10:40:09,428 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 10:45:26,621 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 10:50:44,430 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 10:56:01,542 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 11:01:20,010 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 11:06:39,398 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:02:48,097 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:08:05,422 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:13:25,818 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:18:44,055 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:24:02,133 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:29:19,288 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:34:36,120 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:39:54,114 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:45:10,879 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:50:29,312 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 12:55:47,423 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 13:01:06,776 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 14:13:42,672 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 14:19:01,916 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 14:24:20,909 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 14:29:40,207 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 14:34:58,476 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 14:40:19,196 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 15:43:38,412 [ERROR] tracking_server: ngrok error: The ngrok process errored on start: failed to send authentication request: failed to fetch CRL. errors encountered: timed out fetching CRL.
+2026-06-18 15:43:38,415 [INFO] tracking_server: Public URL saved: http://localhost:5001
+2026-06-18 15:43:38,423 [INFO] tracking_server: Gmail reply poller started — checks every 5 minutes
+2026-06-18 15:43:39,658 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-18 15:48:59,576 [INFO] tracking_server: Checking replies for 5 sent emails...
+2026-06-19 10:21:54,835 [INFO] message_generator: Generating whatsapp message for: Priya Sharma (provider: groq)
+2026-06-19 10:21:58,078 [INFO] message_generator: Groq used 282 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:21:58,080 [INFO] message_generator: Message generated for Priya Sharma (whatsapp)
+2026-06-19 10:21:59,194 [ERROR] whatsapp_sender: WhatsApp API error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"Aa4buoGqqfP4_A9yFxEJx9B"}}
+2026-06-19 10:21:59,202 [INFO] message_generator: Generating whatsapp message for: Arjun Mehta (provider: groq)
+2026-06-19 10:21:59,921 [INFO] message_generator: Groq used 285 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:21:59,922 [INFO] message_generator: Message generated for Arjun Mehta (whatsapp)
+2026-06-19 10:22:00,880 [ERROR] whatsapp_sender: WhatsApp API error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AcyrHBGWtxzVzrH-nyD8aBC"}}
+2026-06-19 10:22:00,897 [INFO] message_generator: Generating whatsapp message for: Sunita Rao (provider: groq)
+2026-06-19 10:22:01,417 [INFO] message_generator: Groq used 288 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:22:01,418 [INFO] message_generator: Message generated for Sunita Rao (whatsapp)
+2026-06-19 10:22:02,771 [ERROR] whatsapp_sender: WhatsApp API error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"APqArK1r_SxOSCKcnuwHw8F"}}
+2026-06-19 10:22:02,788 [INFO] message_generator: Generating whatsapp message for: Vikram Nair (provider: groq)
+2026-06-19 10:22:03,387 [INFO] message_generator: Groq used 295 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:22:03,387 [INFO] message_generator: Message generated for Vikram Nair (whatsapp)
+2026-06-19 10:22:04,329 [ERROR] whatsapp_sender: WhatsApp API error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A93UGU3VKQ2BhtyHtSdknn9"}}
+2026-06-19 10:22:04,349 [INFO] message_generator: Generating whatsapp message for: Deepa Krishnan (provider: groq)
+2026-06-19 10:22:04,923 [INFO] message_generator: Groq used 285 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:22:04,924 [INFO] message_generator: Message generated for Deepa Krishnan (whatsapp)
+2026-06-19 10:22:05,946 [ERROR] whatsapp_sender: WhatsApp API error 401: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AvS1bFeV8fQ8AudMFYNwrvu"}}
+2026-06-19 10:26:06,348 [INFO] message_generator: Generating whatsapp message for: Priya Sharma (provider: groq)
+2026-06-19 10:26:08,453 [INFO] message_generator: Groq used 294 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:26:08,453 [INFO] message_generator: Message generated for Priya Sharma (whatsapp)
+2026-06-19 10:26:10,586 [INFO] whatsapp_sender: WhatsApp sent to +917483494846 — message_id: wamid.HBgMOTE3NDgzNDk0ODQ2FQIAERgSRUI1NUQwRUJDQjg3MTZEODgzAA==
+2026-06-19 10:26:40,608 [INFO] message_generator: Generating whatsapp message for: Arjun Mehta (provider: groq)
+2026-06-19 10:26:41,711 [INFO] message_generator: Groq used 296 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:26:41,717 [INFO] message_generator: Message generated for Arjun Mehta (whatsapp)
+2026-06-19 10:26:44,784 [INFO] whatsapp_sender: WhatsApp sent to +917483494846 — message_id: wamid.HBgMOTE3NDgzNDk0ODQ2FQIAERgSRDNDMkJBMEEwMzY3MTMxQ0Q4AA==
+2026-06-19 10:27:14,805 [INFO] message_generator: Generating whatsapp message for: Sunita Rao (provider: groq)
+2026-06-19 10:27:15,939 [INFO] message_generator: Groq used 261 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:27:15,939 [INFO] message_generator: Message generated for Sunita Rao (whatsapp)
+2026-06-19 10:27:17,993 [INFO] whatsapp_sender: WhatsApp sent to +917483494846 — message_id: wamid.HBgMOTE3NDgzNDk0ODQ2FQIAERgSMDdDMDM0RkJENjU2N0ZDMEE5AA==
+2026-06-19 10:27:48,019 [INFO] message_generator: Generating whatsapp message for: Vikram Nair (provider: groq)
+2026-06-19 10:27:48,951 [INFO] message_generator: Groq used 276 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:27:48,952 [INFO] message_generator: Message generated for Vikram Nair (whatsapp)
+2026-06-19 10:27:50,317 [INFO] whatsapp_sender: WhatsApp sent to +917483494846 — message_id: wamid.HBgMOTE3NDgzNDk0ODQ2FQIAERgSRTc5NkNGMzEyM0E3OEY5QjYzAA==
+2026-06-19 10:28:20,355 [INFO] message_generator: Generating whatsapp message for: Deepa Krishnan (provider: groq)
+2026-06-19 10:28:20,936 [INFO] message_generator: Groq used 285 tokens (model: llama-3.1-8b-instant)
+2026-06-19 10:28:20,937 [INFO] message_generator: Message generated for Deepa Krishnan (whatsapp)
+2026-06-19 10:28:21,883 [INFO] whatsapp_sender: WhatsApp sent to +917483494846 — message_id: wamid.HBgMOTE3NDgzNDk0ODQ2FQIAERgSMzkwREJFMjExNUMyNjdFMzVGAA==
+2026-06-19 10:34:07,478 [INFO] tracker: Marked opened: msg #20
+2026-06-19 10:34:14,715 [INFO] tracker: Marked replied: msg #20
+2026-06-19 10:35:05,722 [INFO] tracker: Marked opened: msg #30
+2026-06-19 10:35:14,974 [INFO] tracker: Marked replied: msg #30
+2026-06-19 19:23:25,150 [INFO] email_sender: Pixel URL: http://localhost:5001/track/open/19
+2026-06-19 19:23:25,152 [INFO] email_sender: Tracking pixel embedded for msg #19
+2026-06-19 19:23:29,115 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Efficient Sales Operations for Apollo HealthCare' [tracking #19]
+2026-06-19 19:25:55,614 [INFO] email_sender: Pixel URL: http://localhost:5001/track/open/19
+2026-06-19 19:25:55,615 [INFO] email_sender: Tracking pixel embedded for msg #19
+2026-06-19 19:25:58,812 [INFO] email_sender: Email sent to vikram.nair@apollo.com — 'Efficient Sales Operations for Apollo HealthCare' [tracking #19]
+2026-06-21 15:00:15,775 [INFO] tracker: Marked opened: msg #19
+2026-06-21 15:00:18,634 [INFO] tracker: Marked replied: msg #19
+2026-06-21 15:00:25,766 [INFO] tracker: Marked opened: msg #29
+2026-06-21 15:00:27,901 [INFO] tracker: Marked replied: msg #29
+2026-06-21 22:48:48,851 [INFO] stage1_scraper: DEMO MODE — inserting 5 fake leads for segment: CTO healthcare India
+2026-06-21 22:48:48,865 [INFO] stage1_scraper: Demo: inserted 5 fake leads
+2026-06-21 22:48:48,970 [INFO] message_generator: Generating email message for: Priya Sharma (provider: groq)
+2026-06-21 22:48:55,691 [INFO] message_generator: Groq used 334 tokens (model: llama-3.1-8b-instant)
+2026-06-21 22:48:55,692 [INFO] message_generator: Message generated for Priya Sharma (email)
+2026-06-21 22:48:55,723 [INFO] email_sender: Pixel URL: http://localhost:5001/track/open/1
+2026-06-21 22:48:55,725 [INFO] email_sender: Tracking pixel embedded for msg #1
+2026-06-21 22:49:00,079 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Exploring Sales Automation Opportunities for HealthTech India' [tracking #1]
+2026-06-21 22:49:30,100 [INFO] message_generator: Generating email message for: Arjun Mehta (provider: groq)
+2026-06-21 22:49:31,410 [INFO] message_generator: Groq used 334 tokens (model: llama-3.1-8b-instant)
+2026-06-21 22:49:31,411 [INFO] message_generator: Message generated for Arjun Mehta (email)
+2026-06-21 22:49:31,436 [INFO] email_sender: Pixel URL: http://localhost:5001/track/open/2
+2026-06-21 22:49:31,437 [INFO] email_sender: Tracking pixel embedded for msg #2
+2026-06-21 22:49:35,709 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Sales Efficiency at MedPlus Solutions' [tracking #2]
+2026-06-21 22:50:05,730 [INFO] message_generator: Generating email message for: Sunita Rao (provider: groq)
+2026-06-21 22:50:06,943 [INFO] message_generator: Groq used 325 tokens (model: llama-3.1-8b-instant)
+2026-06-21 22:50:06,944 [INFO] message_generator: Message generated for Sunita Rao (email)
+2026-06-21 22:50:06,968 [INFO] email_sender: Pixel URL: http://localhost:5001/track/open/3
+2026-06-21 22:50:06,969 [INFO] email_sender: Tracking pixel embedded for msg #3
+2026-06-21 22:50:10,525 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Improving Sales Efficiency at CareFirst Digital' [tracking #3]
+2026-06-21 22:50:40,547 [INFO] message_generator: Generating email message for: Vikram Nair (provider: groq)
+2026-06-21 22:50:41,759 [INFO] message_generator: Groq used 315 tokens (model: llama-3.1-8b-instant)
+2026-06-21 22:50:41,760 [INFO] message_generator: Message generated for Vikram Nair (email)
+2026-06-21 22:50:41,786 [INFO] email_sender: Pixel URL: http://localhost:5001/track/open/4
+2026-06-21 22:50:41,786 [INFO] email_sender: Tracking pixel embedded for msg #4
+2026-06-21 22:50:45,547 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Automating Sales Workflows for Apollo HealthCare' [tracking #4]
+2026-06-21 22:51:15,568 [INFO] message_generator: Generating email message for: Deepa Krishnan (provider: groq)
+2026-06-21 22:51:16,780 [INFO] message_generator: Groq used 317 tokens (model: llama-3.1-8b-instant)
+2026-06-21 22:51:16,781 [INFO] message_generator: Message generated for Deepa Krishnan (email)
+2026-06-21 22:51:16,805 [INFO] email_sender: Pixel URL: http://localhost:5001/track/open/5
+2026-06-21 22:51:16,805 [INFO] email_sender: Tracking pixel embedded for msg #5
+2026-06-21 22:51:20,362 [INFO] email_sender: Email sent to juneadjunead84@gmail.com — 'Automating Sales Workflows for Practo Technologies' [tracking #5]
+2026-06-21 22:53:19,581 [INFO] tracker: Marked opened: msg #5
+2026-06-22 16:20:12,001 [INFO] tracker: Marked opened: msg #4
+2026-06-22 16:20:14,081 [INFO] tracker: Marked replied: msg #5
