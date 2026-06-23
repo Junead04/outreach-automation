@@ -3,7 +3,7 @@ streamlit_app.py — Complete Outreach Automation UI
 Run: streamlit run streamlit_app.py
 """
 
-import sys, os, sqlite3, io, csv
+import sys, os, io, csv
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import pandas as pd
@@ -79,8 +79,9 @@ init_tracking_db()
 
 # ── Helpers ───────────────────────────────────────────────────────────────────
 def get_all_leads(stage_filter=None, search=None):
-    conn = sqlite3.connect(DATABASE_PATH)
-    conn.row_factory = sqlite3.Row
+    from utils.database import get_connection, _q
+    conn = get_connection()
+    c = conn.cursor()
     q = "SELECT * FROM leads WHERE 1=1"
     params = []
     if stage_filter:
@@ -89,7 +90,8 @@ def get_all_leads(stage_filter=None, search=None):
         q += " AND (full_name LIKE ? OR company LIKE ? OR job_title LIKE ?)"
         params += [f"%{search}%"] * 3
     q += " ORDER BY created_at DESC LIMIT 500"
-    rows = conn.execute(q, params).fetchall()
+    c.execute(_q(q), params)
+    rows = c.fetchall()
     conn.close()
     return [dict(r) for r in rows]
 
