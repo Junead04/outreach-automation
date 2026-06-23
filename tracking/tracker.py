@@ -19,13 +19,20 @@ def init_tracking_db():
 def mark_opened(msg_id: int):
     conn = get_connection()
     c = conn.cursor()
-    now = _now_func()
-    c.execute(_q(f"""
-        UPDATE messages
-        SET opened_at = COALESCE(opened_at, {now}),
-            open_count = COALESCE(open_count, 0) + 1
-        WHERE id = ?
-    """), (msg_id,))
+    if USE_POSTGRES:
+        c.execute("""
+            UPDATE messages
+            SET opened_at = COALESCE(opened_at, NOW()::text),
+                open_count = COALESCE(open_count, 0) + 1
+            WHERE id = %s
+        """, (msg_id,))
+    else:
+        c.execute("""
+            UPDATE messages
+            SET opened_at = COALESCE(opened_at, datetime('now')),
+                open_count = COALESCE(open_count, 0) + 1
+            WHERE id = ?
+        """, (msg_id,))
     conn.commit()
     conn.close()
     logger.info(f"Marked opened: msg #{msg_id}")
@@ -34,10 +41,14 @@ def mark_opened(msg_id: int):
 def mark_replied(msg_id: int, reply_text: str = ""):
     conn = get_connection()
     c = conn.cursor()
-    now = _now_func()
-    c.execute(_q(f"""
-        UPDATE messages SET replied_at = {now}, reply_text = ? WHERE id = ?
-    """), (reply_text, msg_id))
+    if USE_POSTGRES:
+        c.execute("""
+            UPDATE messages SET replied_at = NOW()::text, reply_text = %s WHERE id = %s
+        """, (reply_text, msg_id))
+    else:
+        c.execute("""
+            UPDATE messages SET replied_at = datetime('now'), reply_text = ? WHERE id = ?
+        """, (reply_text, msg_id))
     conn.commit()
     conn.close()
     logger.info(f"Marked replied: msg #{msg_id}")
@@ -46,8 +57,14 @@ def mark_replied(msg_id: int, reply_text: str = ""):
 def mark_delivered(msg_id: int):
     conn = get_connection()
     c = conn.cursor()
-    now = _now_func()
-    c.execute(_q(f"UPDATE messages SET delivered_at = {now}, status='sent' WHERE id = ?"), (msg_id,))
+    if USE_POSTGRES:
+        c.execute("""
+            UPDATE messages SET delivered_at = NOW()::text, status='sent' WHERE id = %s
+        """, (msg_id,))
+    else:
+        c.execute("""
+            UPDATE messages SET delivered_at = datetime('now'), status='sent' WHERE id = ?
+        """, (msg_id,))
     conn.commit()
     conn.close()
 
