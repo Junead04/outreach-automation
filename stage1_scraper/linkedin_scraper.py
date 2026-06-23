@@ -218,21 +218,32 @@ def scrape_demo(segment: str, limit: int = 10) -> int:
         {"full_name": "Suresh Kumar",   "first_name": "Suresh",  "last_name": "Kumar",    "job_title": "Head of IT",              "company": "Narayana Health",     "location": "Bangalore, India", "linkedin_url": "https://linkedin.com/in/suresh-kumar-demo",   "scrape_segment": segment,"email": "suresh.kumar@narayanahealth.org",  "stage": 2},
     ]
     saved = 0
-    import sqlite3 as _sq3
-    _conn = _sq3.connect(__import__('os').getenv("DATABASE_PATH","database/leads.db"))
+    from utils.database import get_connection, USE_POSTGRES
+    conn = get_connection()
+    c = conn.cursor()
     for lead in demo_leads[:limit]:
         try:
-            _conn.execute("""
-                INSERT OR IGNORE INTO leads
-                (full_name,first_name,last_name,job_title,company,
-                location,linkedin_url,scrape_segment,email,stage)
-                VALUES(:full_name,:first_name,:last_name,:job_title,:company,
-                    :location,:linkedin_url,:scrape_segment,:email,:stage)
-            """, lead)
+            if USE_POSTGRES:
+                c.execute("""
+                    INSERT INTO leads
+                    (full_name,first_name,last_name,job_title,company,
+                    location,linkedin_url,scrape_segment,email,phone,stage)
+                    VALUES (%(full_name)s,%(first_name)s,%(last_name)s,%(job_title)s,%(company)s,
+                            %(location)s,%(linkedin_url)s,%(scrape_segment)s,%(email)s,%(phone)s,%(stage)s)
+                    ON CONFLICT (linkedin_url) DO NOTHING
+                """, {**lead, "phone": lead.get("phone","")})
+            else:
+                c.execute("""
+                    INSERT OR IGNORE INTO leads
+                    (full_name,first_name,last_name,job_title,company,
+                    location,linkedin_url,scrape_segment,email,phone,stage)
+                    VALUES (:full_name,:first_name,:last_name,:job_title,:company,
+                            :location,:linkedin_url,:scrape_segment,:email,:phone,:stage)
+                """, {**lead, "phone": lead.get("phone","")})
             saved += 1
-        except Exception:
-            pass
-    _conn.commit()
-    _conn.close()
+        except Exception as e:
+            logger.error(f"Demo lead insert error: {e}")
+    conn.commit()
+    conn.close()
     logger.info(f"Demo: inserted {saved} fake leads")
     return saved
